@@ -73,3 +73,14 @@ body {
     transform: translateY(0);
   }
 }
+/* Special styling for frustration point */
+.frustration {
+  background: #7f1d1d; /* dark red */
+  border-left: 6px solid #f87171; /* red accent */
+  color: #fee2e2; /* softer red-pink text */
+  font-style: italic;
+}
+
+.frustration span {
+  font-size: 1.6rem;
+}
